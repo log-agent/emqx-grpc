@@ -1,3 +1,6 @@
+Remove-Item Env:GOROOT -ErrorAction SilentlyContinue
+$env:GOTOOLCHAIN = "go1.25.12"
+
 go env -w GOOS=linux
 go env -w CGO_ENABLED=0
 

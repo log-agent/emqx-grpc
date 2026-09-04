@@ -1,6 +1,8 @@
 module github.com/log-agent/emqx-grpc
 
-go 1.20
+go 1.25.0
+
+toolchain go1.25.12
 
 require (
 	github.com/snowlyg/helper v0.1.43

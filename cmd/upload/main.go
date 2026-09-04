@@ -334,7 +334,7 @@ func (grc *Grpcurl) EmqxStatus(serName string) (bool, error) {
 		return false, err
 	} else {
 		if res.Status == http.StatusBadRequest {
-			return false, fmt.Errorf(res.Message)
+			return false, errors.New(res.Message)
 		}
 	}
 	return true, nil
